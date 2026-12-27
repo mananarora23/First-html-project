@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up form</title>
+</head>
+<body>
+    <h1>Application Form:</h1>
+    <p>This is an application form to register yourself in xyz</p>
+    <hr>
+    <form>
+    <div>
+        <p>Enter User details:</p>
+        <p><b>Full name:</b>
+        <input type="text" placeholder="Enter your Full name"> </p>
+        <p><b>Email Address:</b>
+        <input type="text" placeholder="xyz@gmail.com"> </p>
+        <p><b>Phone Number:</b>
+        <select name="city" id="city">
+            <option value="--country code--">--country code--</option>
+            <option value="+1 USA">+1 USA</option>
+            <option value="+33 France">+33 France</option>
+            <option value="+49 Germany">+49 Germany</option>
+            <option value="+81 Japan">+81 Japan</option>
+            <option value="+91 India">+91 India</option>
+        </select>
+        <input type="text" placeholder="+00  00000-00000"></p>
+        <p><b>Date of Birth: <input type="date" placeholder="DD/MM/YYYY"></b></p>
+        <p>
+            <b>
+                Gender:
+                     <select name="gender" id="gender">
+                        <option value="--Select Gender--">--Select Gender--</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Others">Others</option>
+                    </select>
+            </b>
+        </p>
+        <p><b>Password: <input type="password" placeholder="Enter your Password"></b></p>
+        <p><b>Confirm Password: <input type="password" placeholder="Confirm your Password"></b></p>
+        <hr>
+        <p>
+            <label for="id1">
+                <input type="checkbox" value="terms and conditions" name="T/C" id="id1">
+            </label> 
+            I agree to the <a href="TC.html" target="_main"">Terms and Conditions</a>
+            <br>
+            <textarea name="Feedback" placeholder="Please enter your feedback" rows=4 cols="30"></textarea>
+        </p>
+        <input type="submit" value="Register Now">
+        <input type="reset" value="clear">
+    </div>
+    </form>
+    <p>Already have an account? <a href="Login.html">Login here</a></p>
+</body>
+</html>
